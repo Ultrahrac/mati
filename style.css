@@ -1,0 +1,60 @@
+body {
+    background-image: url("img/Strom.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: black;
+    align-content: center;
+
+}
+
+
+h1 {
+    width: min(900px, 85%);
+    margin: 5rem auto;
+    padding: 2rem;
+    border: 1px solid #ffffff30;
+    border-radius: 24px;
+    background: #ffffff0d;
+    backdrop-filter: blur(2px);
+    text-align: center;
+    font-size: 3rem;
+}
+
+a {
+    text
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 10px;
+    background: #72c9e8;
+    color: #10232b;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 800px;
+}
+
+.obsah {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+img {
+    width: 700px;
+    height: auto;
+    border-radius: 20px;
+}
+
+p {
+    margin: 0;
+    padding: 0 80px 40px 80px;
+    font-size: 20px;
+    text-align: justify;
+    line-height: 36px;
+    background-color: rgb(0 0 0 / 50%);
+    border-radius: 20px;
+    padding: 20px;
+    color: chartreuse;
+}
